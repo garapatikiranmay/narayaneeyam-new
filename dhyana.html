@@ -12,9 +12,17 @@
     .back-btn { background: var(--bg); color: var(--accent); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font-size: 15px; font-weight: bold; text-decoration: none; }
     .top-title { font-size: 18px; font-weight: bold; color: var(--accent); }
     .container { max-width: 720px; margin: 14px auto; padding: 0 12px; }
+    .header-box { text-align: center; background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 16px; }
+    .header-box h2 { color: var(--accent); font-size: 20px; margin: 4px 0; }
+    .header-box p { font-size: 16px; margin: 4px 0; font-weight: bold; color: #444; }
+    .audio-card { background: var(--card); border: 2px solid var(--btn); border-radius: 12px; padding: 14px; margin-bottom: 18px; text-align: center; box-shadow: 0 3px 8px rgba(79,70,229,0.1); }
+    .audio-title { font-size: 16px; font-weight: bold; color: var(--btn); margin-bottom: 10px; }
+    audio { width: 100%; height: 42px; }
+    .audio-note { font-size: 13px; color: #555; margin-top: 8px; }
+    .audio-note a { color: var(--accent); font-weight: bold; text-decoration: none; }
     .sloka-card { background: var(--card); border: 1.5px solid var(--border); border-left: 5px solid var(--accent); border-radius: 12px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 5px rgba(0,0,0,0.04); }
     .sloka-num { font-size: 14px; font-weight: bold; color: var(--btn); margin-bottom: 6px; }
-    .sloka-text { font-size: 19px; line-height: 1.8; font-weight: 500; margin: 0; white-space: pre-line; }
+    .sloka-text { font-size: 19px; line-height: 1.85; font-weight: 500; margin: 0; white-space: pre-line; }
     .nav-footer { display: flex; justify-content: space-between; margin-top: 20px; }
     .nav-btn { background: var(--btn); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: bold; font-size: 15px; }
   </style>
@@ -26,56 +34,65 @@
   </div>
 
   <div class="container">
+    <div class="header-box">
+      <p>॥ శ్రీహరిః ॥</p>
+      <h2>నారాయణభట్టతిరికృతమ్ శ్రీమన్నారాయణీయము</h2>
+      <p>॥ ఓం ॥ శ్రీపరమాత్మనే నమః</p>
+    </div>
+
+    <div class="audio-card">
+      <div class="audio-title">🔊 ధ్యాన శ్లోకాల ఆడియో వినండి</div>
+      <audio controls preload="none">
+        <source src="https://drive.google.com/uc?export=download&id=1xrvGhPUeyXg6VC_17UTlI_xVNpUwjTvB" type="audio/mp4" />
+        మీ బ్రౌజర్ ఆడియో ప్లేయర్‌ను సపోర్ట్ చేయడం లేదు.
+      </audio>
+      <div class="audio-note">
+        ఒకవేళ ఇక్కడ ప్లే కాకపోతే, <a href="https://drive.google.com/file/d/1xrvGhPUeyXg6VC_17UTlI_xVNpUwjTvB/view?usp=drivesdk" target="_blank">నేరుగా ఆడియో ఓపెన్ చేయండి ›</a>
+      </div>
+    </div>
+
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 1</div>
-      <p class="sloka-text">శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ |
-ప్రసన్నవదనం ధ్యాయేత్ సర్వ విఘ్నోపశాంతయే ||</p>
+      <p class="sloka-text">గురురేవ గతిర్ గురుమేవ భజే గురుణైవ సహాస్మి నమో గురవే ।
+న గురోః పరమం శిశురస్మి గురోః మతిరస్తి గురౌ మమ పాహి గురో ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 2</div>
-      <p class="sloka-text">వ్యాసం వసిష్ఠనప్తారం శక్తేః పౌత్రమకల్మషమ్ |
-పరాశరాత్మజం వందే శుకతాతం తపోనిధిమ్ ||</p>
+      <p class="sloka-text">శ్రీకాన్తో మాతులో యస్య జననీ సర్వ మంగళా ।
+జనకః శంకరో దేవః తం వన్దే కుఞ్జరాననమ్ ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 3</div>
-      <p class="sloka-text">నారాయణం నమస్కృత్య నరం చైవ నరోత్తమమ్ |
-దేవీం సరస్వతీం వ్యాసం తతో జయముదీరయేత్ ||</p>
+      <p class="sloka-text">పీతామ్బరం కరవిరాజిత-శంఖ-చక్ర-కౌమోదకీ-సరసిజం కరుణాసముద్రమ్ ।
+రాధాసహాయమతిసున్దరమన్దహాసం వాతాలయేశమనిశం హృది భావయామి ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 4</div>
-      <p class="sloka-text">అప్రాప్య మేఘశ్యామస్య శ్రీరంగస్థానవాసినః |
-నమో భగవతే తస్మై కృష్ణాయాద్భుతకర్మణే ||</p>
+      <p class="sloka-text">శ్రీ రామ రామ రామేతి రమే రామే మనోరమే ।
+సహస్రనామ తత్తుల్యం రామ నామ వరాననే ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 5</div>
-      <p class="sloka-text">శాంతాకారం భుజగశయనం పద్మనాభం సురేశం
-విశ్వాధారం గగనసదృశం మేఘవర్ణం శుభాంగమ్ |
-లక్ష్మీకాంతం కమలనయనం యోగిహృద్ధ్యానగమ్యం
-వందే విష్ణుం భవభయహరం సర్వలోకైకనాథమ్ ||</p>
+      <p class="sloka-text">లక్ష్మీం క్షీరసముద్రరాజ తనయాం శ్రీరంగధామేశ్వరీమ్ ।
+దాసీభూత సమస్తదేవ వనితాం లోకైక దీపాంకురామ్ ॥
+శ్రీమన్మంద కటాక్ష లబ్ధవిభవద్-బ్రహ్మేంద్ర గంగాధరామ్ ।
+త్వాం త్రైలోక్య కుటుంబినీం సరసిజాం వందే ముకుందప్రియామ్ ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 6</div>
-      <p class="sloka-text">కృష్ణాయ వాసుదేవాయ హరయే పరమాత్మనే |
-ప్రణతక్లేశనాశాయ గోవిందాయ నమో నమః ||</p>
+      <p class="sloka-text">సచ్చిదానంద రూపాయ, విశ్వోత్పత్యాది హేతవే ।
+తాపత్రయ వినాశాయ, శ్రీకృష్ణాయ వయం నుమః ॥</p>
     </div>
 
     <div class="sloka-card">
       <div class="sloka-num">శ్లోకం 7</div>
-      <p class="sloka-text">గురుర్బ్రహ్మా గురుర్విష్ణుః గురుర్దేవో మహేశ్వరః |
-గురుస్సాక్షాత్ పరబ్రహ్మ తస్మై శ్రీ గురవే నమః ||</p>
-    </div>
-
-    <div class="sloka-card">
-      <div class="sloka-num">శ్లోకం 8</div>
-      <p class="sloka-text">నమోఽస్తు నారాయణభట్టపాదాయ
-నారాయణీయప్రథమావతారిణే |
-నమోఽస్తు తస్మై గురువాయుపురీశాయ
-భక్తానుకంపిన్ భవరోగవైద్యాయ ||</p>
+      <p class="sloka-text">గురువాయుపురాధీశం విష్ణుం నారాయణం హరిమ్ ।
+వాసుదేవం జగన్నాథం కృష్ణం వందే జగద్గురుమ్ ॥</p>
     </div>
 
     <div class="nav-footer">
